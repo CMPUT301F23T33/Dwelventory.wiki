@@ -19,4 +19,4 @@
 * Resource: [Camera Image](https://www.flaticon.com/free-icon/camera_2005100)
 * Resource: [Garbage Bin Image](https://www.flaticon.com/free-icon/recycle-bin_3976961)
 * Resource: [Filter Icon](https://www.freeiconspng.com/downloadimg/25230)
-* Resource: [Sort Icon](https://icons8.com/icons/set/filter)
+* Resource: [Sort Icon](https://icons8.com/icon/21637/tune)
