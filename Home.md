@@ -16,3 +16,4 @@ Welcome to the Dwelventory wiki!
 ### Part 2
 * [Backlog](https://github.com/CMPUT301F23T33/Dwelventory/issues)
 * [UI Mockup](https://github.com/CMPUT301F23T33/Dwelventory/wiki/UI-Mockup)
+* [CRC Cards](https://github.com/CMPUT301F23T33/Dwelventory/wiki/CRC-Cards)
