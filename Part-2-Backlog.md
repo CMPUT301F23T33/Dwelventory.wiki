@@ -8,8 +8,10 @@ This is the project part 2 backlog
 ### US 01.02.01
 ![US-1-2](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/312d9fce-52c7-437c-b4c8-86805d6b11f6)
 ### US 01.03.01
+![US-1-3](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/3fd938f7-8886-4b09-9150-946c2fb18a1e)
 
 ### US 01.04.01
+![US-1-4](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/f48a233a-5dbe-4a28-883b-cf83e8b18e58)
 
 ## List of Items
 
