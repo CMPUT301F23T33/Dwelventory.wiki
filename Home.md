@@ -8,7 +8,7 @@ Welcome to the Dwelventory wiki!
 | (Insert name here)  | asenthi1  |
 | (Insert name here)  | teymurlu  |
 | (Insert name here)  | ekeys  |
-| (Insert name here)  | echiew  |
+| Evelyn Chiew  | echiew  |
 | Derrick Chen  | dschen  |
 ## Project Milestones
 ### Part 1
