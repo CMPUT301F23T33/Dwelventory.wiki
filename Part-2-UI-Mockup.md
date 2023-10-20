@@ -3,3 +3,10 @@
 ## Image References
 * Resource: [Flower Image](https://www.vecteezy.com/vector-art/10566040-bright-flowers-in-a-pot-vector-cartoon-illustration)
     * Author: Chunya Pootawonsup
+* Resource: [Crystal Image](https://www.istockphoto.com/vector/pastel-crystal-gems-gm1068846220-285910971)
+    * Author: Sudowoodo
+* Resource: [Saved Photos](https://apptopia.com/google-play/app/com.flayvr.flayvr/about)
+* Resource: [Barcode Image](https://barcodeszambia.com/wp-content/uploads/sites/105/2013/11/SSCC-Pallet-Barcode-e1496481329885.jpg)
+* Resource: [Black Camera Screen](https://community.oneplus.com/user/1099454003005620677
+https://community.oneplus.com/thread/1401617)
+    * Author: jaydeep_8897
