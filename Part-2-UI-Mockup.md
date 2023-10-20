@@ -12,3 +12,4 @@
 * Resource: [Dwarf Cartoon Character Icon Cute Tiny Old Man Sketch <3](https://all-free-download.com/free-vector/download/dwarf_cartoon_character_icon_cute_tiny_old_man_sketch_6923873.html)
     * Author: All-free-download.com
 * Resource: [Blue Checkmark Emoji](https://emojiterra.com/ballot-box-with-check/)
+* Resource: [Transparent Profile Icon](https://www.pngall.com/profile-png/)
