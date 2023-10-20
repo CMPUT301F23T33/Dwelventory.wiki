@@ -7,6 +7,5 @@
     * Author: Sudowoodo
 * Resource: [Saved Photos](https://apptopia.com/google-play/app/com.flayvr.flayvr/about)
 * Resource: [Barcode Image](https://barcodeszambia.com/wp-content/uploads/sites/105/2013/11/SSCC-Pallet-Barcode-e1496481329885.jpg)
-* Resource: [Black Camera Screen](https://community.oneplus.com/user/1099454003005620677
-https://community.oneplus.com/thread/1401617)
+* Resource: [Black Camera Screen](https://community.oneplus.com/user/1099454003005620677)
     * Author: jaydeep_8897
