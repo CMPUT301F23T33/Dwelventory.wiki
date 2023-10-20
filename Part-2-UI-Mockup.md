@@ -15,3 +15,5 @@
 * Resource: [Transparent Profile Icon](https://www.pngall.com/profile-png/)
 * Resource: [Goat Cartoon Animal Character](https://www.vecteezy.com/vector-art/4589349-goat-cartoon-animal-character)
     * Author: Chunya Pootawonsup
+* Resource: [Gallery Image](https://www.flaticon.com/free-icon/gallery_1375157)
+* Resource: [Camera Image](https://www.flaticon.com/free-icon/camera_2005100)
