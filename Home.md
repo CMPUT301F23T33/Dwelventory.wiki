@@ -4,7 +4,7 @@ Welcome to the Dwelventory wiki!
 ## Members
 | Name | CCID |
 | ------------- | ------------- |
-| (Insert name here)  | mariagab  |
+| Maggie Lacson  | mariagab  |
 | (Insert name here)  | asenthi1  |
 | (Insert name here)  | teymurlu  |
 | (Insert name here)  | ekeys  |
