@@ -14,6 +14,6 @@ Welcome to the Dwelventory wiki!
 ### Part 1
 * [Team members](https://github.com/CMPUT301F23T33/Dwelventory/blob/main/doc/team.txt)
 ### Part 2
-* [Backlog](https://github.com/CMPUT301F23T33/Dwelventory/issues)
+* [Backlog](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-2-Backlog)
 * [UI Mockup](https://github.com/CMPUT301F23T33/Dwelventory/wiki/UI-Mockup)
 * [CRC Cards](https://github.com/CMPUT301F23T33/Dwelventory/wiki/CRC-Cards)
