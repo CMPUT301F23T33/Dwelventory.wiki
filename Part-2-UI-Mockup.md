@@ -13,3 +13,5 @@
     * Author: All-free-download.com
 * Resource: [Blue Checkmark Emoji](https://emojiterra.com/ballot-box-with-check/)
 * Resource: [Transparent Profile Icon](https://www.pngall.com/profile-png/)
+* Resource: [Goat Cartoon Animal Character](https://www.vecteezy.com/vector-art/4589349-goat-cartoon-animal-character)
+    * Author: Chunya Pootawonsup
