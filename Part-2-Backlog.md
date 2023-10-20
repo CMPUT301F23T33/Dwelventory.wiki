@@ -50,6 +50,7 @@ This is the project part 2 backlog
 ## Photographs
 
 ### US 04.01.01
+![US 04 01 01](https://github.com/CMPUT301F23T33/Dwelventory/assets/113130753/86422b4a-9e26-4a8a-86e4-72fc087ce8af)
 
 ### US 04.02.01
 ![US 04 02 01](https://github.com/CMPUT301F23T33/Dwelventory/assets/113130753/dd1ee78c-2552-4f7d-a925-478750250bd3)
