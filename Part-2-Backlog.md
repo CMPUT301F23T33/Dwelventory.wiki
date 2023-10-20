@@ -56,3 +56,4 @@ This is the project part 2 backlog
 ## User Profile
 
 ### US 06.01.01
+![US 06 01 01](https://github.com/CMPUT301F23T33/Dwelventory/assets/113130753/107a08d1-c361-439a-82b8-486b2710a99a)
