@@ -9,3 +9,4 @@
 * Resource: [Barcode Image](https://barcodeszambia.com/wp-content/uploads/sites/105/2013/11/SSCC-Pallet-Barcode-e1496481329885.jpg)
 * Resource: [Black Camera Screen](https://community.oneplus.com/user/1099454003005620677)
     * Author: jaydeep_8897
+* Resource: [Dwarf Cartoon Character Icon Cute Tiny Old Man Sketch <3](https://all-free-download.com/free-vector/download/dwarf_cartoon_character_icon_cute_tiny_old_man_sketch_6923873.html)
