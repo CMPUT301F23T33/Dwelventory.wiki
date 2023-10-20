@@ -41,6 +41,7 @@ This is the project part 2 backlog
 ## Tags
 
 ### US 03.01.01
+<img width="632" alt="Screenshot 2023-10-19 at 7 06 39 PM" src="https://github.com/CMPUT301F23T33/Dwelventory/assets/58317354/edfbbe94-5732-4f7a-a688-d0e555f59e3b">
 
 ### US 03.02.01
 
