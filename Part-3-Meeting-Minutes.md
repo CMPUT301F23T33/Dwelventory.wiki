@@ -11,3 +11,6 @@
 * Review UI mockups
     * No need for sign up and login page, use anonymous authentication
 * Split up work for Part 3
+### Completed Tasks
+* Create Android Studio base code for project
+* Create corresponding Firebase database
