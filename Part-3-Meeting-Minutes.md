@@ -14,3 +14,20 @@
 ### Completed Tasks
 * Create Android Studio base code for project
 * Create corresponding Firebase database
+
+## Thursday, Oct. 25, 2023
+### Attendance
+- [X] Maggie
+- [X] Abhishek
+- [X] Aykhan
+- [X] Ethan
+- [] Evelyn
+- [X] Derrick
+
+### Takeaways
+
+### Completed Tasks
+* Finish Firebase Authentication
+* Setup main activity layout with images
+* Create add/edit/view item xml
+* Create edit tag dialog fragment
