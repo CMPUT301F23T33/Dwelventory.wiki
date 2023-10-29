@@ -1,4 +1,4 @@
-## Friday, Oct. 26, 2023
+## Thursday, Oct. 25, 2023
 ### Attendance
 - [X] Maggie
 - [X] Abhishek
