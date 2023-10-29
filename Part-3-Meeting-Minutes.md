@@ -21,7 +21,7 @@
 - [X] Abhishek
 - [X] Aykhan
 - [X] Ethan
-- [O] Evelyn
+- [ ] Evelyn
 - [X] Derrick
 
 ### Takeaways
