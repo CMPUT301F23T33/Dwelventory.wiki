@@ -25,6 +25,12 @@
 - [X] Derrick
 
 ### Takeaways
+* Ethan: Selecting tags for Items. Adding Tags when the Item is first created.
+* Abhishek: Selecting multiple items at once.
+* Aykhan: Filter Button and Functionality. Implement filter for each category as much as possible by Thursday.
+* Derrick: Sorting Items. Implement sort for each category as much as possible by Thursday.
+* Maggie: Adding Items to the ListView. Works on Edit Activity
+* Evie: TBD
 
 ### Completed Tasks
 * Finish Firebase Authentication
