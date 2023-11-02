@@ -1,5 +1,5 @@
 ## UI Mockup
-![User Interface Mockup (1)](https://github.com/CMPUT301F23T33/Dwelventory/assets/126719218/2fb5bc3f-6477-41fc-8ba6-411142944626)
+![User Interface Mockup (2)](https://github.com/CMPUT301F23T33/Dwelventory/assets/126719218/4c6d070a-253c-4e3e-8805-75b997d0c55c)
 ## Image References
 * Resource: [Flower Image](https://www.vecteezy.com/vector-art/10566040-bright-flowers-in-a-pot-vector-cartoon-illustration)
     * Author: Chunya Pootawonsup
