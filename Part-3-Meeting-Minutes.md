@@ -15,7 +15,7 @@
 * Create Android Studio base code for project
 * Create corresponding Firebase database
 
-## Thursday, Oct. 25, 2023
+## Thursday, Oct. 29, 2023
 ### Attendance
 - [X] Maggie
 - [X] Abhishek
