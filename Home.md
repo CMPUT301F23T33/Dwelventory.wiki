@@ -19,3 +19,4 @@ Welcome to the Dwelventory wiki!
 * [CRC Cards](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-2-CRC-Cards)
 ### Part 3
 * [Meeting Minutes](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-3-Meeting-Minutes)
+* [Part 3 UML Diagram](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-3-UML-Diagram)
