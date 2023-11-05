@@ -15,7 +15,7 @@
 * Create Android Studio base code for project
 * Create corresponding Firebase database
 
-## Thursday, Oct. 29, 2023
+## Sunday, Oct. 29, 2023
 ### Attendance
 - [X] Maggie
 - [X] Abhishek
@@ -30,10 +30,39 @@
 * Aykhan: Filter Button and Functionality. Implement filter for each category as much as possible by Thursday.
 * Derrick: Sorting Items. Implement sort for each category as much as possible by Thursday.
 * Maggie: Adding Items to the ListView. Works on Edit Activity
-* Evie: TBD
+* Evie: Deleting items and updating estimated total
 
 ### Completed Tasks
 * Finish Firebase Authentication
 * Setup main activity layout with images
 * Create add/edit/view item xml
 * Create edit tag dialog fragment
+
+## Thursday, Nov. 2, 2023
+### Attendance
+- [X] Maggie
+- [X] Abhishek
+- [X] Aykhan
+- [X] Ethan
+- [X] Evelyn
+- [X] Derrick
+
+### Takeaways
+* Reviewed finished work of each team member
+* Clarified Part 3 requirements with TA
+
+### Completed Tasks
+* Continued working on assigned tasks
+* Updated UI mockup according to TA feedback
+
+## Sunday, Nov. 5, 2023
+### Attendance
+- [X] Maggie
+- [X] Abhishek
+- [X] Aykhan
+- [X] Ethan
+- [X] Evelyn
+- [X] Derrick
+
+### Takeaways
+### Completed Tasks
