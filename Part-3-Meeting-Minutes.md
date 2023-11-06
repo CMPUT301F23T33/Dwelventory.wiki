@@ -65,4 +65,14 @@
 - [X] Derrick
 
 ### Takeaways
+* Reviewed finished work of each team member
+* Clarified what has been done for Part 3 (halfway checkpoint)
+* Clarified what still needs to be done for Part 3 (Javadocs and tests)
+
 ### Completed Tasks
+* Selecting multiple items
+* Deleting items
+* Sorting items
+* Adding and editing items
+* Applying tags
+* UML class diagram
