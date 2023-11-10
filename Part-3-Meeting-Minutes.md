@@ -91,6 +91,7 @@
 
 ### Completed Tasks
 * Tests for code
+* Debugging issues with Firebase and testing
 * Filtering by date, make, description
 * Adding and editing items
 * Applying tags
