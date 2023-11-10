@@ -22,3 +22,4 @@ Welcome to the Dwelventory wiki!
 * [Meeting Minutes](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-3-Meeting-Minutes)
 * [UI Mockup and Storyboard](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-3-UI-Mockup-and-Storyboard)
 * [UML Diagram](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-3-UML-Diagram)
+* [Backlog](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Updated-Product-Backlog)
