@@ -1,5 +1,5 @@
 ## Storyboard Sequence
-![User Interface Mockup (2)](https://github.com/CMPUT301F23T33/Dwelventory/assets/126719218/4c6d070a-253c-4e3e-8805-75b997d0c55c)
+![User Interface Mockup (2)](https://github.com/CMPUT301F23T33/Dwelventory/assets/58317354/59efb273-b9da-4e2d-a68f-15dcc0e4b655)
 ## Image References
 * Resource: [Flower Image](https://www.vecteezy.com/vector-art/10566040-bright-flowers-in-a-pot-vector-cartoon-illustration)
     * Author: Chunya Pootawonsup
