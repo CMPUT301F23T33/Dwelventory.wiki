@@ -3,38 +3,38 @@ This is the project part 2 backlog
 
 ## Items
 ### US 01.01.01
-![US 01 01 01](https://github.com/CMPUT301F23T33/Dwelventory/assets/113130753/b5882031-da0b-4d95-b960-9af07bec1259)
+
 
 ### US 01.02.01
-![US-1-2](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/312d9fce-52c7-437c-b4c8-86805d6b11f6)
+
 ### US 01.03.01
-![US-1-3](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/3fd938f7-8886-4b09-9150-946c2fb18a1e)
+
 
 ### US 01.04.01
-![US-1-4](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/f48a233a-5dbe-4a28-883b-cf83e8b18e58)
+
 
 ## List of Items
 
 ### US 02.01.01
-![US-2-1](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/d3b3c2f7-9b91-4c1f-843e-5081a8bfa531)
+
 
 ### US 02.02.01
-![US-2-2](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/89f46ff7-2ed9-4777-ad58-f7b2ffd2768d)
+
 
 ### US 02.03.01
-![US-2-3](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/1373d583-2198-462f-90e9-6d15e88a2a59)
+
 
 ### US 02.04.01
-![US-2-4](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/6bc68742-a6f8-4e9a-8794-25cff0dbd42e)
+
 
 ### US 02.05.01
-![US-2-5](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/e3613102-292f-4927-986c-fbcdcb632777)
+
 
 ### US 02.06.01
-![US-2-6](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/c28b7def-7a14-41fe-ab68-ba74dea832b7)
+
 
 ### US 02.07.01
-![US-2-7](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/24fb0452-fa59-404d-aea7-3c5f0c7b38e1)
+
 
 ## Tags
 
