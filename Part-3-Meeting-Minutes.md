@@ -76,3 +76,22 @@
 * Adding and editing items
 * Applying tags
 * UML class diagram
+
+## Thursday, Nov. 9, 2023
+### Attendance
+- [X] Maggie
+- [X] Abhishek
+- [X] Aykhan
+- [X] Ethan
+- [X] Evelyn
+- [X] Derrick
+
+### Takeaways
+* Clarified sorting and filtering by tags
+
+### Completed Tasks
+* Tests for code
+* Filtering by date, make, description
+* Adding and editing items
+* Applying tags
+* UML class diagram
