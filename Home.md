@@ -28,3 +28,4 @@ Welcome to the Dwelventory wiki!
 * [Updated Part 4 Meeting Minutes Sheet](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Meeting-Minutes-(Part-4-Updates))
 * [Updated Part 4 UML](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-4-UML)
 * [Updated Part 4 Storyboard and Mockups](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-4-Mockups-and-StoryBoard)
+* [Updated Part 4 CRC Cards](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Updated-and-Completed-CRC-Cards)
