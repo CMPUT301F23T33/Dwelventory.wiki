@@ -26,3 +26,4 @@ Welcome to the Dwelventory wiki!
 ### Part 4
 * [Updated Backlog](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Updated-and-Completed-Product-Backlog)
 * [Updated Part 4 Meeting Minutes Sheet](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Meeting-Minutes-(Part-4-Updates))
+* [Updated Pat 4 UML](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-4-UML)
