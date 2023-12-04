@@ -24,3 +24,4 @@ Welcome to the Dwelventory wiki!
 * [UML Diagram](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Part-3-UML-Diagram)
 * [Backlog](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Updated-Product-Backlog)
 ### Part 4
+* [Updated Backlog](https://github.com/CMPUT301F23T33/Dwelventory/wiki/Updated-and-Completed-Product-Backlog)
