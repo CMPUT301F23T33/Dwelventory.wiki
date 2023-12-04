@@ -113,12 +113,12 @@
 - Was the week after reading week and our second meetup of this project part 4 startup. Discussed TA feedback to address UI issues and start working on the high risk User Stories in regards to filtering and scanning.
 ## Meeting Goals:
 - Assigned work Equally based on user stories
-Evelyn: Working on the Camera app functionality to attach photos from the camera to an item in the specified list. She worked on completing a photo fragment for selecting items to a specific list.
-Ethan: Working on updating the UML class diagram for the new classes added from the camera functionality and the updated filtering. Also updated UI storyboard to reflect the feedback from the TA to indicate that a user can filter by multiple Tags. Also worked on addressing TA feedback by adding more UI mockups which were missing from Part 2 to add to part 4.
-Aykhan: Working on the filtering user stories by writing tests and updating errors that occurred during the tests in regards to filtering by multiple keywords. Also discovered that the app crashes when the date input was incorrect. Also wanted to refine filtering to allow for multiple filters at a time.
-Abhishek: Working on researching the camera functionality and Google's AI machine learning kit to help work on scanning barcodes and filling in descriptions. Also worked with Maggie to input the scanning integer codes.
-Derrick: Working on fixing unique Login for each user and researching ideas to mock the Firebase anonymous authentication so that our tests can be ran more than once to help with our development.
-Maggie: Working on addressing TA feedback in regards to updating the UI elements to display date,cost,image,model,make,description since the TA said we are filtering based on those criteria. Also worked on refining UI element sizing for accessibility and changing the colour,text schemes.
+- Evelyn: Working on the Camera app functionality to attach photos from the camera to an item in the specified list. She worked on completing a photo fragment for selecting items to a specific list.
+- Ethan: Working on updating the UML class diagram for the new classes added from the camera functionality and the updated filtering. Also updated UI storyboard to reflect the feedback from the TA to indicate that a user can filter by multiple Tags. Also worked on addressing TA feedback by adding more UI mockups which were missing from Part 2 to add to part 4.
+- Aykhan: Working on the filtering user stories by writing tests and updating errors that occurred during the tests in regards to filtering by multiple keywords. Also discovered that the app crashes when the date input was incorrect. Also wanted to refine filtering to allow for multiple filters at a time.
+- Abhishek: Working on researching the camera functionality and Google's AI machine learning kit to help work on scanning barcodes and filling in descriptions. Also worked with Maggie to input the scanning integer codes.
+- Derrick: Working on fixing unique Login for each user and researching ideas to mock the Firebase anonymous authentication so that our tests can be ran more than once to help with our development.
+- Maggie: Working on addressing TA feedback in regards to updating the UI elements to display date,cost,image,model,make,description since the TA said we are filtering based on those criteria. Also worked on refining UI element sizing for accessibility and changing the colour,text schemes.
 ## Completed:
 - Fixed Item UI display to display all required information from TA feedback.
 - Fixed UI storyboard and mockups to reflect TA feedback on missing UI mockups and filtering by multiple tags.
