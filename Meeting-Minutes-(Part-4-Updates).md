@@ -111,6 +111,7 @@
 - Disussion revolved around getting TA feedback after the demo and fixing errors that arose during the demo.
 - TA implied that our UI should be updated before providing actual feedback email which allowed us to address UI during the Lab meeting
 - Split up remaining 7 User Stories based on Risk level and team strengths and their prior knowledge from research over the reading week and previous user stories completed.
+- Noticed during DEMO that the filtering fragments were not updating the tags properly in the firebase. Discussed on ways to fix.
 ## User stories Planned:
 - Camera Functionality for taking photos with the camera to attach them to an item within the app
 - Filtering by Tags (Multiple Tags at a time as address via TA part 2 feedback of our UI mockups and storyboard)
@@ -155,5 +156,30 @@
 - Fixed UI storyboard and mockups to reflect TA feedback on missing UI mockups and filtering by multiple tags.
 - Fixed Anonymous Authentication in regards to being able to mock a user to be able to run tests.
 - Updated Filtering fragments to include listviews to allow users to search for elements in their item database with spaces, allowed for filtering user stories to be completed and allowed extra time for trying to filter items by multiple filters at a time.
+## Thursday November 30, 2023
+
+### Attendance
+- [X] Maggie
+- [X] Abhishek
+- [X] Aykhan
+- [ ] Ethan
+- [X] Evelyn
+- [X] Derrick
+
+## Disucssion:
+- Final meeting before the deadline on December 4 2023 at 4:00pm MST. Discussed on splitting up the remaining high risk user stories such as scanning and photo attachment.
+- Sprint of the camera stories
+- UI storyboards need to be updated 
+- CRC cards need to be updated.
+- UML diagram needs to be updated
+- Javadocs need to be added
+- Tests need to be fixed
+## Meeting Goals:
+- Evelyn: Finishing up user story on attaching photos and assisting with other photo attachment and firebase storage
+- Ethan: Working on updating UI storyboard, mockups, CRC cards, also working on user story for selecting photos from gallery and storing in firebase
+- Abhishek: Working on Scanning user stories, began working on serial number scanning and picked up barcode scanning user story
+- Maggie: Continued on addressing TA UI feedback and began taking lead with the scanning user story to help assist Abhishek.
+- Derrick: Continuing fixing bugs with login user story and firebase anonymous authentication
+- Aykhan: Fixing bugs with filtering and continuing to find ways to implement multiple filters at the same time. Fixing date filter bugs and other filter layouts. 
 
 
