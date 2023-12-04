@@ -1,6 +1,7 @@
 ## UI Mockup
 
-![MOCKUPS](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/a033c2ef-72c8-4263-9230-f059e3c0d0e0)
+![MOCKSUPS #3](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/29eaee7e-fd90-4170-ba95-447fcabc4a6c)
+
 
 
 ## Storyboard Sequence
