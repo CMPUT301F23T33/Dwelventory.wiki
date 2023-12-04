@@ -98,7 +98,38 @@
 * UML class diagram
 -----------------------------------------------------------------------------
 ### PART 4 MEETING MINUTES STARTS:
+## Thursday November 21, 2023
 
+### Attendance
+- [X] Maggie
+- [X] Abhishek
+- [X] Aykhan
+- [X] Ethan
+- [X] Evelyn
+- [X] Derrick
+## Disucssion:
+- Disussion revolved around getting TA feedback after the demo and fixing errors that arose during the demo.
+- TA implied that our UI should be updated before providing actual feedback email which allowed us to address UI during the Lab meeting
+- Split up remaining 7 User Stories based on Risk level and team strengths and their prior knowledge from research over the reading week and previous user stories completed.
+## User stories Planned:
+- Camera Functionality for taking photos with the camera to attach them to an item within the app
+- Filtering by Tags (Multiple Tags at a time as address via TA part 2 feedback of our UI mockups and storyboard)
+- Sorting by Tags User story as functionality for ascending and descending ordering was already implemented for other sorting techniques. Builds off of that.
+## Planned Updates:
+- Updating the UI functionality and looks to make color distinctions with the app apparent and indicators for the user more noticable (Tag selection indicator)
+- Updating color scheme of the app UI elements
+- Continue adding tests for the user stories completed due to the Firebase authentication causing them to fail due to assertion errors.
+## Meeting Goals:
+- Aykhan: Working on the user story for sorting by Tags, was assigned to work on it.
+- Ethan: Working on filtering by Tags since he worked on previous Tag related user stories.
+- Maggie: Working on updating UI elements in regards to TA feedback
+- Abhishek: Working on researching camerax functionality for next sprint for scanning items using Google ML kit
+- Evelyn: Working on camera User story as she did research on it over the reading week and is confident to implement it. Working on attaching these photos for items.
+- Derrick: Working with TA advice for fixing UI tests due to firebase Authentication
+## Ideas:
+- Wondered if we should switch to using our own activity for logging in users for the specified user story. Idea was that we will remain to use firebase authentication.
+## Completed:
+- First sprint after reading week. First instance of a sprint planned. Last sprint completed on Thursday November 9, 2023. Nothing done over reading week, nothing new completed.
 
 ## Sunday November 26, 2023
 
