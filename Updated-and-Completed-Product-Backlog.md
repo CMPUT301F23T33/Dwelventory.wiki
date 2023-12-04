@@ -4,7 +4,8 @@ This is the project part 3 backlog
 ## Items
 ### US 01.01.01
 
-![Uploading Screenshot 2023-12-04 085336.png…]()
+![Screenshot 2023-12-04 085336](https://github.com/CMPUT301F23T33/Dwelventory/assets/107374579/4f6f00dd-a097-4c6e-80f4-24eaebc63e44)
+
 
 
 ### US 01.02.01
